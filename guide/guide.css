@@ -29,3 +29,10 @@ footer{padding:30px 0;border-top:1px solid #cfc5ad}
 footer .place{color:#894119;text-align:center;margin-top:34px}
 #note:not(:empty){position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:#163c39;color:white;border-radius:12px;padding:12px 18px;width:max-content;max-width:90%}
 @media(max-width:600px){input{width:100%}summary{gap:10px}.num{letter-spacing:0}header{background-size:auto 100%}}
+
+.directory h3{margin:0;font:normal 22px/1.25 Georgia,serif}
+.directory ul{list-style:none;margin:12px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:10px 18px}
+.directory li{border-top:1px solid #cfc5ad;padding-top:8px}
+.directory strong{font-weight:600}
+.directory small{margin-top:2px}
+.directory .zone{color:#803c18}
